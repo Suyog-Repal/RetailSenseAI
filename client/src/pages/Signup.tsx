@@ -32,7 +32,8 @@ export default function Signup() {
 
   const signupMutation = useMutation({
     mutationFn: async (data: InsertRetailer) => {
-      return await apiRequest("POST", "/api/auth/signup", data);
+      const response = await apiRequest("POST", "/api/auth/signup", data);
+      return await response.json();
     },
     onSuccess: (data) => {
       setUser(data);

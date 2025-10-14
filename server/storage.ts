@@ -88,7 +88,12 @@ export class MemStorage implements IStorage {
 
   async createProduct(insertProduct: InsertProduct): Promise<Product> {
     const id = randomUUID();
-    const product: Product = { ...insertProduct, id };
+    const product: Product = { 
+      ...insertProduct, 
+      id,
+      rating: insertProduct.rating ?? 0,
+      conversionProbability: insertProduct.conversionProbability ?? 0
+    };
     this.products.set(id, product);
     return product;
   }
@@ -97,7 +102,8 @@ export class MemStorage implements IStorage {
   async createCustomerBehavior(insertBehavior: InsertCustomerBehavior): Promise<CustomerBehavior> {
     const id = randomUUID();
     const behavior: CustomerBehavior = { 
-      ...insertBehavior, 
+      ...insertBehavior,
+      productId: insertBehavior.productId ?? null,
       id,
       timestamp: new Date()
     };
