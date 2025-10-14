@@ -1,0 +1,138 @@
+Title: RetailSense — AI-Driven Retail Analytics Platform
+
+Goal: Build a full-stack, production-ready, beautifully designed and highly interactive web application for “RetailSense”, an AI-powered retail optimization system.
+
+The app must integrate machine learning models, data analytics, and a user-friendly dashboard for retailers to understand customer behavior, predict purchase intent, and optimize store/e-commerce performance.
+
+Tech Stack Requirements:
+
+Frontend: React + Tailwind CSS (clean, modern, responsive, professional UI)
+
+Backend: Node.js + Express.js
+
+Database: MongoDB (for flexible behavior data storage) or MySQL (for structured transaction data)
+
+AI/ML Integration: Python Flask API or TensorFlow.js for model inference
+
+Hosting Ready: Code should be structured to deploy on Render/Vercel
+
+Core Features to Include:
+
+🧭 1. Landing Page
+
+Eye-catching hero section describing “AI for Retail Optimization”
+
+Highlights features: “Purchase Intent Prediction”, “Emotion Analytics”, “Store Heatmaps”, “Personalized Recommendations”
+
+CTA buttons like “Try Demo”, “Upload Data”, “Dashboard”
+
+📊 2. Admin Login / Retailer Signup
+
+Secure JWT authentication
+
+Retailer registration with store details
+
+Dashboard access after login
+
+📈 3. Dashboard (Main Page)
+
+Upload CSV or video dataset (e.g., customer logs, store camera feed)
+
+Real-time data visualization with charts (Recharts or Chart.js):
+
+Customer dwell time vs interest heatmap
+
+Emotion analytics from video
+
+Predicted purchase intent scores
+
+Recommended next best actions
+
+Tabs for:
+
+Behavior Analytics
+
+AI Predictions
+
+Product Optimization
+
+🤖 4. AI Model Integration
+
+Backend connects to ML models (Flask or Python API):
+
+Emotion Detection model (DeepFace / FER)
+
+Purchase Intent Prediction model (trained using XGBoost or RandomForest)
+
+Recommendation System (content-based or collaborative filtering)
+
+Display results in an interpretable form:
+
+Charts, confidence scores, and color-coded recommendations
+
+🧩 5. Database Design
+
+Retailers Collection/Table
+
+name, email, password, company_name, store_id
+
+Customer Behavior Collection
+
+session_id, product_id, emotion_state, dwell_time, purchase_intent_score
+
+Product Collection
+
+product_id, name, category, price, rating, conversion_probability
+
+💬 6. Recommendations Page
+
+Dynamic recommendations for:
+
+Product placement optimization
+
+Pricing strategies
+
+Personalized discounts based on intent levels
+
+🖼️ 7. Aesthetics & UX
+
+Use modern, glassmorphic UI with Tailwind
+
+Include icons and visuals (Lucide React icons)
+
+Use smooth animations (Framer Motion)
+
+Minimal, retail-themed color palette (white, light beige, and deep blue)
+
+Bonus Features (for higher score and innovation):
+
+Integrate an AI Chat Assistant (LLM-based) to answer “What’s my best-selling product today?”
+
+Predictive trend analysis panel for future sales based on emotion trends
+
+API endpoints for data analytics (e.g., /api/insights, /api/predictions)
+
+Role-based access control (Admin vs Retail Staff)
+
+Developer Goals:
+
+Maintain modular structure: /frontend, /backend, /models, /database
+
+Ensure clean, well-documented code
+
+Include .env sample for API keys
+
+Make it easy to integrate AI models and update datasets
+
+Final Deliverable:
+A deployable RetailSense web platform with:
+
+Complete frontend + backend code
+
+Database connection
+
+Fully functional ML model integration
+
+Interactive dashboards and stunning UI
+
+Tested locally and ready for deployment
